@@ -8,24 +8,24 @@
 - [ ] Check [AWS call](https://www.amazon.science/research-awards/call-for-proposals/aws-cryptography-call-for-proposals-fall-2026) 📅 1st Oct - 4th Nov
 - [ ] Check [RCF call](https://www.aka.fi/en/) with Tanveer
 # Conferences
+All the plan and todo for the past conferences are here: [[Conferences]]
 
 ### Deadlines
 To see the live deadlines: https://sec-deadlines.github.io/
 # Projects
 ### REINFORCE
-- [ ] Fill the M01-M06 technical report before 15th Nov
+- [x] Fill the M01-M06 technical report before 15th Nov ✅ 2026-11-29
 - [ ] 
 ### PiQASO
-- [ ] 
+- [x] review the implementation section in D4.1 ✅ 2026-11-29
 - [ ] 
 ### Swarmchestrate
 - [ ] 
 
-
 # Courses
-- [x] Repository assignment ✅ 2026-10-28
-- [ ] Publishing the date&times for phase one on moodle 📅 2026-11-15 
-- [ ] Check the remaining students and groups from the emails until Friday
+- [x] run the phase 1 meetings ✅ 2026-11-29
+- [ ] 
+
 
 # Others
 - [ ] Pay the car & parking invoice
