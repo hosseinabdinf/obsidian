@@ -8,33 +8,24 @@
 - [ ] Check [AWS call](https://www.amazon.science/research-awards/call-for-proposals/aws-cryptography-call-for-proposals-fall-2026) 📅 1st Oct - 4th Nov
 - [ ] Check [RCF call](https://www.aka.fi/en/) with Tanveer
 # Conferences
-Old plans and tracks are here: [[Conferences]]
 
-<<<<<<< main
-
-### ESORICS 2026 - Rome
-<13-19 Sep>
-- [x] Camera-Ready ✅ 2026-10-07
-- [x] Registration ✅ 2026-10-07
-- [x] HHE Kombat presentation ✅ 2026-10-07
-- [x] M2Blue claim ✅ 2026-10-07
-=======
->>>>>>> origin/main
-
+### Deadlines
+To see the live deadlines: https://sec-deadlines.github.io/
 # Projects
 ### REINFORCE
-- [x] Fill the M01-M06 technical report before 15th Nov ✅ 2026-11-29
+- [ ] Fill the M01-M06 technical report before 15th Nov
 - [ ] 
 ### PiQASO
-- [x] Review the implementation section for deliverable D4.1. ✅ 2026-11-29
+- [ ] 
 - [ ] 
 ### Swarmchestrate
 - [ ] 
 
 
 # Courses
-- [ ] 
-- [ ] 
+- [x] Repository assignment ✅ 2026-10-28
+- [ ] Publishing the date&times for phase one on moodle 📅 2026-11-15 
+- [ ] Check the remaining students and groups from the emails until Friday
 
 # Others
 - [ ] Pay the car & parking invoice
