@@ -16,7 +16,7 @@ Old plans and tracks are here: [[Conferences]]
 - [x] Fill the M01-M06 technical report before 15th Nov ✅ 2026-11-29
 - [ ] 
 ### PiQASO
-- [ ] 
+- [x] Review the implementation section for deliverable D4.1. ✅ 2026-11-29
 - [ ] 
 ### Swarmchestrate
 - [ ] 
