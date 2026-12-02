@@ -1,5 +1,7 @@
 
 # Work
+- [ ] possibly submitting OA and old AoS to https://ifipsec.org/
+- [ ] Add experiment to new AoS
 - [ ] 
 # Research
 - [ ] Check https://datatracker.ietf.org/doc/draft-irtf-cfrg-aegis-aead/
@@ -24,7 +26,7 @@ To see the live deadlines: https://sec-deadlines.github.io/
 
 # Courses
 - [x] run the phase 1 meetings ✅ 2026-11-29
-- [ ] 
+- [ ] Add the booking for Phase 3 DL: 14.12
 
 
 # Others
