@@ -4,9 +4,9 @@
   - **2026 - OPTIMIST@CHES - Accepted**
 
 - [6] Search and Compute (SSE+HHE)
-  - 2026 - ACNS - Extended version - ?
+  - 2026 - ACNS - Extended version - Rejected
   - 2026 - PETS - Extended version - desk rejection
-  - 2026 - NordSec - ?
+  - 2026 - NordSec - Rejected
   - 2026 - CANS - Rejected
 
 - [5] Ace of SPADE: Selective and PArtial DEcryption with Post-Quantum Security
@@ -16,7 +16,7 @@
   - 2025 - WAHC (2025) - Reject
 
 - [4] Homomorphic Functional Encryption: Trustless Key Derivation for Functional Encryption
-  - **2026 - WPES (2026) -  Accepted**
+  - **2026 - WPES@CCS (2026) -  Accepted**
   - 2025 - ACNS (2025) - Reject
   - 2025 - Crypto (2025) - Reject
 
