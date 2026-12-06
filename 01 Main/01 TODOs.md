@@ -22,6 +22,10 @@
       - Status: TBD
       - DL: 15 January 2027
       - Notification: 8 March 2027
+- [ ] TURNS Funding [Call](https://research.tuni.fi/turns/turns-funding-call-2027/)
+      - Status: TBD
+      - DL: 15 January 2027
+      - Notification: 25 February 2027
 # Conferences
 All the plan and todo for the past conferences are here: [[Conferences]]
 
