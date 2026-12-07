@@ -1,11 +1,11 @@
 
 # Work
 - [ ] possibly submitting OA and old AoS to [https://ifipsec.org/](https://ifipsec.org/cfp.html)
-      - DL: December 15, 2026 (AoE)
-      - Notification: February 18, 2027
-- [ ] Submit OA long version to AsiaCCS https://asiaccs2027.cityu.edu.mo/
-	- DL: 11 December 2026 (AoE)
-	- Notification: 5 February 2027 (AoE)
+	- DL: December 15, 2026 (AoE)
+	- Notification: February 18, 2027
+- [ ] Submit OA long version to [ESORICS 2027](https://www.esorics2027.org/)
+	- DL: January 08, 2027
+	- Notification: March 10, 2027
 - [ ] Add experiment to new AoS
 - [ ] 
 # Research
