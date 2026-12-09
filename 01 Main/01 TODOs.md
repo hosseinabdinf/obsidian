@@ -52,5 +52,6 @@ To see the live deadlines: https://sec-deadlines.github.io/
 - [ ] Pay Credit card debt
 - [ ] Do the time allocation
 - [ ] Write Monthly Report
-- [ ] 
+- [ ] add back account in traficaom
+- [ ] Pay car tax + book inspection on June 1st
 
